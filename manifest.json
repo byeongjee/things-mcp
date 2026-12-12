@@ -1,0 +1,95 @@
+{
+  "manifest_version": "0.3",
+  "name": "things-applescript",
+  "display_name": "Things (AppleScript)",
+  "version": "1.0.0",
+  "description": "Read, add, update, complete and delete Things 3 to-dos through AppleScript. No Full Disk Access needed.",
+  "author": {
+    "name": "Claude"
+  },
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server/index.js"
+      ]
+    }
+  },
+  "tools": [
+    {
+      "name": "check_connection",
+      "description": "Check Things connection"
+    },
+    {
+      "name": "list_todos",
+      "description": "List to-dos in a Things list"
+    },
+    {
+      "name": "search_todos",
+      "description": "Search to-dos by text"
+    },
+    {
+      "name": "get_item",
+      "description": "Get a to-do or project"
+    },
+    {
+      "name": "list_projects",
+      "description": "List projects"
+    },
+    {
+      "name": "list_project_todos",
+      "description": "List to-dos in a project"
+    },
+    {
+      "name": "list_areas",
+      "description": "List areas"
+    },
+    {
+      "name": "list_tags",
+      "description": "List tags"
+    },
+    {
+      "name": "add_todo",
+      "description": "Create a to-do"
+    },
+    {
+      "name": "add_project",
+      "description": "Create a project"
+    },
+    {
+      "name": "update_item",
+      "description": "Update a to-do or project"
+    },
+    {
+      "name": "complete_items",
+      "description": "Complete to-dos"
+    },
+    {
+      "name": "cancel_items",
+      "description": "Cancel to-dos"
+    },
+    {
+      "name": "reopen_items",
+      "description": "Reopen to-dos"
+    },
+    {
+      "name": "delete_items",
+      "description": "Delete to-dos (to Trash)"
+    },
+    {
+      "name": "restore_items",
+      "description": "Restore from Trash"
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "darwin"
+    ],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  },
+  "license": "MIT"
+}
